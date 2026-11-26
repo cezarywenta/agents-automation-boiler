@@ -1,0 +1,2 @@
+# Evaluation protocol
+Compare mini-SWE-agent, OpenHands, spec-driven OpenHands, independent verification, and adaptive routing. Freeze model/version, task set, environment and budget. Use held-out internal issues plus SWE-bench and Terminal-Bench; repeat runs and report confidence intervals, failure classes, cost and latency. Primary metric: independently verified accepted patches / attempted tasks. Secondary: first-pass CI, escaped defects, cost per accepted PR, human intervention, time to valid patch. Do not tune on holdout tasks. No measured performance is claimed yet.

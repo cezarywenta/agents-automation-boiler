@@ -1,0 +1,443 @@
+{
+  "mode": "simulation",
+  "scenario": "repair",
+  "status": "deployed",
+  "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+  "candidate": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+  "deployed": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+  "metrics": {
+    "attempts": 2,
+    "first_pass_ci": false,
+    "accepted": true,
+    "rollback": false,
+    "event_count": 44
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "spec.constitution",
+      "status": "pass",
+      "detail": {
+        "criteria": [
+          "add returns sum",
+          "no new vulnerabilities"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "context.retrieve",
+      "status": "pass",
+      "detail": {
+        "sources": [
+          "AGENTS.md",
+          "ADR",
+          "AST"
+        ]
+      }
+    },
+    {
+      "sequence": 3,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "spec.plan",
+      "status": "pass",
+      "detail": {
+        "tasks": [
+          "implement add",
+          "verify independently"
+        ]
+      }
+    },
+    {
+      "sequence": 4,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "policy.route",
+      "status": "pass",
+      "detail": {
+        "risk": "standard"
+      }
+    },
+    {
+      "sequence": 5,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "sandbox.allocate",
+      "status": "pass",
+      "detail": {
+        "isolation": "simulated",
+        "attempt": 1
+      }
+    },
+    {
+      "sequence": 6,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "agent.implement",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d",
+        "source": "def add(a: int, b: int) -> int:\n    return a - b\n",
+        "attempt": 1
+      }
+    },
+    {
+      "sequence": 7,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.unit",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 8,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.integration",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 9,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.contract",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 10,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.e2e",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 11,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.mutation",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 12,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.architecture",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 13,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sonarqube",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 14,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sast",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 15,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sca",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 16,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.secrets",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 17,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.review",
+      "status": "fail",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 18,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.revision_binding",
+      "status": "pass",
+      "detail": {
+        "revision": "9445c47952abb8a7fc5d4a905d55b5be05771df1d69362ec597f9a50f7ede40d"
+      }
+    },
+    {
+      "sequence": 19,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "policy.quality_gate",
+      "status": "fail",
+      "detail": {
+        "failed": [
+          "unit",
+          "integration",
+          "contract",
+          "e2e",
+          "mutation",
+          "sonarqube",
+          "review"
+        ]
+      }
+    },
+    {
+      "sequence": 20,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "agent.repair",
+      "status": "pass",
+      "detail": {
+        "attempt": 1
+      }
+    },
+    {
+      "sequence": 21,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "sandbox.allocate",
+      "status": "pass",
+      "detail": {
+        "isolation": "simulated",
+        "attempt": 2
+      }
+    },
+    {
+      "sequence": 22,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "agent.implement",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "source": "def add(a: int, b: int) -> int:\n    return a + b\n",
+        "attempt": 2
+      }
+    },
+    {
+      "sequence": 23,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.unit",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 24,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.integration",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 25,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.contract",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 26,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.e2e",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 27,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.mutation",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 28,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.architecture",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 29,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sonarqube",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 30,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sast",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 31,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.sca",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 32,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.secrets",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 33,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.review",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 34,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "verify.revision_binding",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 35,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "policy.quality_gate",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "coverage": 100,
+        "duplication": 0
+      }
+    },
+    {
+      "sequence": 36,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "pr.review",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 37,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "ci.build",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 38,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "ci.sbom",
+      "status": "pass",
+      "detail": {
+        "format": "CycloneDX",
+        "simulated": true
+      }
+    },
+    {
+      "sequence": 39,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "ci.sign",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "simulated": true
+      }
+    },
+    {
+      "sequence": 40,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "cd.staging",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 41,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "cd.canary",
+      "status": "pass",
+      "detail": {
+        "traffic_percent": 10
+      }
+    },
+    {
+      "sequence": 42,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "sre.slo",
+      "status": "pass",
+      "detail": {
+        "error_rate": 0.001,
+        "threshold": 0.01,
+        "latency_p95_ms": 120
+      }
+    },
+    {
+      "sequence": 43,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "cd.promote",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 44,
+      "trace_id": "80a54c6eb65f6c115c4d770c8323b051",
+      "stage": "sre.feedback",
+      "status": "pass",
+      "detail": {
+        "action": "retain evidence for regression dataset"
+      }
+    }
+  ]
+}

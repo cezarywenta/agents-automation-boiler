@@ -1,0 +1,677 @@
+{
+  "runs": [
+    {
+      "id": "demo-2-2-5",
+      "at": "2026-11-25T19:09:38.329746+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "sonar-ts",
+      "revision": "0e6523810856a138a75dec70a9cf3778a5c70b83ac915f22c33f05db97cb3e68",
+      "exit_code": 0,
+      "seconds": 45.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-1-5",
+      "at": "2026-11-25T19:09:38.329723+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "sonar-ts",
+      "revision": "d86580a57f7bf542e85202283cb845953c9d28f80a8e651db08b2fc0b2d6a731",
+      "exit_code": 0,
+      "seconds": 44.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-0-5",
+      "at": "2026-11-25T19:09:38.329701+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "sonar-ts",
+      "revision": "f8809aff4d69bece79dabe35be0c708b890d7eafb841f121330667b77d2e2590",
+      "exit_code": 0,
+      "seconds": 43.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-2-5",
+      "at": "2026-11-25T19:09:38.329677+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "sonar-dotnet",
+      "revision": "0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67",
+      "exit_code": 0,
+      "seconds": 33.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-1-5",
+      "at": "2026-11-25T19:09:38.329655+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "sonar-dotnet",
+      "revision": "28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14",
+      "exit_code": 0,
+      "seconds": 32.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-0-5",
+      "at": "2026-11-25T19:09:38.329629+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "sonar-dotnet",
+      "revision": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860",
+      "exit_code": 0,
+      "seconds": 31.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-2-5",
+      "at": "2026-11-25T19:09:38.329604+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "sonar-java",
+      "revision": "4f46578a5c392cc959f69f525dd84532b1ee9deaba6f1349bc014cea52bc98e9",
+      "exit_code": 0,
+      "seconds": 21.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-1-5",
+      "at": "2026-11-25T19:09:38.329580+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "sonar-java",
+      "revision": "2d54ab36581c7e905efeb3ca6973038a83cfbe1cb1c253cd6c26db4a0320d0ed",
+      "exit_code": 0,
+      "seconds": 20.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-0-5",
+      "at": "2026-11-25T19:09:38.329553+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "sonar-java",
+      "revision": "5a96acc64c72c5b2b890cf2855d036cacc054d61a360be4da12c1fa47dc0b480",
+      "exit_code": 1,
+      "seconds": 19.5,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-2-4",
+      "at": "2026-11-24T19:09:38.329743+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "playwright",
+      "revision": "84a5092e4a5b6fe968fd523fb2fc917dbffae44105f82b6b94c8ed5b9a800223",
+      "exit_code": 0,
+      "seconds": 43.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-1-4",
+      "at": "2026-11-24T19:09:38.329719+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "playwright",
+      "revision": "802b906a18591ead8a6dd809b262ace4c65c16e89764c40ae326cfcff811e10c",
+      "exit_code": 0,
+      "seconds": 42.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-0-4",
+      "at": "2026-11-24T19:09:38.329697+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "playwright",
+      "revision": "fc56dbc6d4652b315b86b71c8d688c1ccdea9c5f1fd07763d2659fde2e2fc49a",
+      "exit_code": 0,
+      "seconds": 41.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-2-4",
+      "at": "2026-11-24T19:09:38.329673+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "gitleaks",
+      "revision": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487",
+      "exit_code": 0,
+      "seconds": 31.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-1-4",
+      "at": "2026-11-24T19:09:38.329650+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "gitleaks",
+      "revision": "9f1f9dce319c4700ef28ec8c53bd3cc8e6abe64c68385479ab89215806a5bdd6",
+      "exit_code": 0,
+      "seconds": 30.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-0-4",
+      "at": "2026-11-24T19:09:38.329625+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "gitleaks",
+      "revision": "5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf",
+      "exit_code": 1,
+      "seconds": 29.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-2-4",
+      "at": "2026-11-24T19:09:38.329599+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "trivy",
+      "revision": "66a3c6db23417d04441d223f67bdf73a5f195a03db472cd55c14388756ceb506",
+      "exit_code": 0,
+      "seconds": 19.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-1-4",
+      "at": "2026-11-24T19:09:38.329576+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "trivy",
+      "revision": "72abdfcd75400cfee271e737b4f112e5f671d3691d215ed616db2ad8d5a7778d",
+      "exit_code": 1,
+      "seconds": 18.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-0-4",
+      "at": "2026-11-24T19:09:38.329548+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "trivy",
+      "revision": "9c1850fcaa632f2189deac5e9b66e02fa85be92a920b6cae7696c9b691e4bacb",
+      "exit_code": 0,
+      "seconds": 17.2,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-2-3",
+      "at": "2026-11-23T19:09:38.329739+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "typescript",
+      "revision": "56f4da26ed956730309fa1488611ee0f13b0ac95ebb1bc9b5d210e31ff70e79c",
+      "exit_code": 0,
+      "seconds": 40.9,
+      "benchmark": "demo-2-2"
+    },
+    {
+      "id": "demo-2-1-3",
+      "at": "2026-11-23T19:09:38.329715+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "typescript",
+      "revision": "d48ff4b2f68a10fd7c86f185a6ccede0dc0f2c48538d697cb33b6ada3f1e85db",
+      "exit_code": 0,
+      "seconds": 39.9,
+      "benchmark": "demo-2-1"
+    },
+    {
+      "id": "demo-2-0-3",
+      "at": "2026-11-23T19:09:38.329693+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "typescript",
+      "revision": "4621c1d55fa4e86ce0dae4288302641baac86dd53f76227c892df9d300682d41",
+      "exit_code": 1,
+      "seconds": 38.9,
+      "benchmark": "demo-2-0"
+    },
+    {
+      "id": "demo-1-2-3",
+      "at": "2026-11-23T19:09:38.329670+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "dotnet",
+      "revision": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "exit_code": 0,
+      "seconds": 28.9,
+      "benchmark": "demo-1-2"
+    },
+    {
+      "id": "demo-1-1-3",
+      "at": "2026-11-23T19:09:38.329645+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "dotnet",
+      "revision": "6c658ee83fb7e812482494f3e416a876f63f418a0b8a1f5e76d47ee4177035cb",
+      "exit_code": 1,
+      "seconds": 27.9,
+      "benchmark": "demo-1-1"
+    },
+    {
+      "id": "demo-1-0-3",
+      "at": "2026-11-23T19:09:38.329621+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "dotnet",
+      "revision": "454f63ac30c8322997ef025edff6abd23e0dbe7b8a3d5126a894e4a168c1b59b",
+      "exit_code": 0,
+      "seconds": 26.9,
+      "benchmark": "demo-1-0"
+    },
+    {
+      "id": "demo-0-2-3",
+      "at": "2026-11-23T19:09:38.329596+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "java",
+      "revision": "168167b979b5fbf412591964c809645cd7d13b52627f208fc1508dd7e6046886",
+      "exit_code": 1,
+      "seconds": 16.9,
+      "benchmark": "demo-0-2"
+    },
+    {
+      "id": "demo-0-1-3",
+      "at": "2026-11-23T19:09:38.329572+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "java",
+      "revision": "b16d9e2bb44a4b728d0431a21c103e1c018b17248d3c95c1902531c9fc1c0ac3",
+      "exit_code": 0,
+      "seconds": 15.9,
+      "benchmark": "demo-0-1"
+    },
+    {
+      "id": "demo-0-0-3",
+      "at": "2026-11-23T19:09:38.329543+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "java",
+      "revision": "88c0413bfef1d0570a8a6f9c780a8d2c9e90c4d107551d62bf3cec9ff1f5b634",
+      "exit_code": 0,
+      "seconds": 14.9,
+      "benchmark": "demo-0-0"
+    },
+    {
+      "id": "demo-2-2-2",
+      "at": "2026-11-22T19:09:38.329736+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "sonar-ts",
+      "revision": "9b871512327c09ce91dd649b3f96a63b7408ef267c8cc5710114e629730cb61f",
+      "exit_code": 0,
+      "seconds": 38.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-1-2",
+      "at": "2026-11-22T19:09:38.329712+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "sonar-ts",
+      "revision": "fa2b7af0a811b9acde602aacb78e3638e8506dfead5fe6c3425b10b526f94bdd",
+      "exit_code": 1,
+      "seconds": 37.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-0-2",
+      "at": "2026-11-22T19:09:38.329690+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "sonar-ts",
+      "revision": "c17edaae86e4016a583e098582f6dbf3eccade8ef83747df9ba617ded9d31309",
+      "exit_code": 0,
+      "seconds": 36.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-2-2",
+      "at": "2026-11-22T19:09:38.329666+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "sonar-dotnet",
+      "revision": "1be00341082e25c4e251ca6713e767f7131a2823b0052caf9c9b006ec512f6cb",
+      "exit_code": 1,
+      "seconds": 26.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-1-2",
+      "at": "2026-11-22T19:09:38.329642+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "sonar-dotnet",
+      "revision": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f",
+      "exit_code": 0,
+      "seconds": 25.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-0-2",
+      "at": "2026-11-22T19:09:38.329618+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "sonar-dotnet",
+      "revision": "37834f2f25762f23e1f74a531cbe445db73d6765ebe60878a7dfbecd7d4af6e1",
+      "exit_code": 0,
+      "seconds": 24.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-2-2",
+      "at": "2026-11-22T19:09:38.329592+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "sonar-java",
+      "revision": "d970990220a1e7e9a1f80ed922d39173e252a34e3739720bbdb55ef3cd9f34b9",
+      "exit_code": 0,
+      "seconds": 14.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-1-2",
+      "at": "2026-11-22T19:09:38.329567+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "sonar-java",
+      "revision": "bf6aaaab7c143ca12ae448c69fb72bb4cf1b29154b9086a927a0a91ae334cdf7",
+      "exit_code": 0,
+      "seconds": 13.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-0-2",
+      "at": "2026-11-22T19:09:38.329537+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "sonar-java",
+      "revision": "a1dd6837f284625bdb1cb68f1dbc85c5dc4d8b05bae24c94ed5f55c477326ea2",
+      "exit_code": 0,
+      "seconds": 12.6,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-2-1",
+      "at": "2026-11-21T19:09:38.329732+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "playwright",
+      "revision": "67e9c3acebb154a282f326d4ff1951cd1f342e58e74d562b556b517da5e56132",
+      "exit_code": 1,
+      "seconds": 36.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-1-1",
+      "at": "2026-11-21T19:09:38.329708+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "playwright",
+      "revision": "093434a3ee9e0a010bb2c2aae06c2614dd24894062a1caf26718a01e175569b8",
+      "exit_code": 0,
+      "seconds": 35.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-0-1",
+      "at": "2026-11-21T19:09:38.329686+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "playwright",
+      "revision": "43974ed74066b207c30ffd0fed5146762e6c60745ac977004bc14507c7c42b50",
+      "exit_code": 0,
+      "seconds": 34.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-2-1",
+      "at": "2026-11-21T19:09:38.329663+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "gitleaks",
+      "revision": "89aa1e580023722db67646e8149eb246c748e180e34a1cf679ab0b41a416d904",
+      "exit_code": 0,
+      "seconds": 24.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-1-1",
+      "at": "2026-11-21T19:09:38.329638+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "gitleaks",
+      "revision": "f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae",
+      "exit_code": 0,
+      "seconds": 23.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-1-0-1",
+      "at": "2026-11-21T19:09:38.329614+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "gitleaks",
+      "revision": "16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44",
+      "exit_code": 0,
+      "seconds": 22.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-2-1",
+      "at": "2026-11-21T19:09:38.329588+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "trivy",
+      "revision": "cad02af28a101dfcacb3c2d942dd93300b2c14aa9551227f8a6e6e81b7cafd2c",
+      "exit_code": 0,
+      "seconds": 12.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-1-1",
+      "at": "2026-11-21T19:09:38.329563+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "trivy",
+      "revision": "8a080cea809d1b9d33b541f3498b1b6366ffc66df75423108947085057cf2f99",
+      "exit_code": 0,
+      "seconds": 11.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-0-0-1",
+      "at": "2026-11-21T19:09:38.329527+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "trivy",
+      "revision": "7a3e6b16cb75f48fb897eff3ae732f3154f6d203b53f33660f01b4c3b6bc2df9",
+      "exit_code": 0,
+      "seconds": 10.3,
+      "benchmark": ""
+    },
+    {
+      "id": "demo-2-2-0",
+      "at": "2026-11-20T19:09:38.329728+00:00",
+      "project": "react-portal",
+      "task": "TASK-003",
+      "tool": "typescript",
+      "revision": "36790ecd55c2030dc553685bef719df653f413a20cdad1bfd1dc934c76686ddd",
+      "exit_code": 0,
+      "seconds": 34.0,
+      "benchmark": "demo-2-2"
+    },
+    {
+      "id": "demo-2-1-0",
+      "at": "2026-11-20T19:09:38.329705+00:00",
+      "project": "react-portal",
+      "task": "TASK-002",
+      "tool": "typescript",
+      "revision": "d29d53701d3c859e29e1b90028eec1ca8e2f29439198b6e036c60951fb458aa1",
+      "exit_code": 0,
+      "seconds": 33.0,
+      "benchmark": "demo-2-1"
+    },
+    {
+      "id": "demo-2-0-0",
+      "at": "2026-11-20T19:09:38.329682+00:00",
+      "project": "react-portal",
+      "task": "TASK-001",
+      "tool": "typescript",
+      "revision": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf",
+      "exit_code": 0,
+      "seconds": 32.0,
+      "benchmark": "demo-2-0"
+    },
+    {
+      "id": "demo-1-2-0",
+      "at": "2026-11-20T19:09:38.329659+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "tool": "dotnet",
+      "revision": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477",
+      "exit_code": 0,
+      "seconds": 22.0,
+      "benchmark": "demo-1-2"
+    },
+    {
+      "id": "demo-1-1-0",
+      "at": "2026-11-20T19:09:38.329633+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "tool": "dotnet",
+      "revision": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3",
+      "exit_code": 0,
+      "seconds": 21.0,
+      "benchmark": "demo-1-1"
+    },
+    {
+      "id": "demo-1-0-0",
+      "at": "2026-11-20T19:09:38.329610+00:00",
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "tool": "dotnet",
+      "revision": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+      "exit_code": 0,
+      "seconds": 20.0,
+      "benchmark": "demo-1-0"
+    },
+    {
+      "id": "demo-0-2-0",
+      "at": "2026-11-20T19:09:38.329584+00:00",
+      "project": "java-orders",
+      "task": "TASK-003",
+      "tool": "java",
+      "revision": "c75f53bdcc638b0f960e571119d83bb877e5f0a8cc8ae6f2b2cda5ea24bb3c7b",
+      "exit_code": 0,
+      "seconds": 10.0,
+      "benchmark": "demo-0-2"
+    },
+    {
+      "id": "demo-0-1-0",
+      "at": "2026-11-20T19:09:38.329559+00:00",
+      "project": "java-orders",
+      "task": "TASK-002",
+      "tool": "java",
+      "revision": "13715f6c8b48ed1b00f509ca29bc826bd04fd6f1ce8d8ebe27fb286312ce3ba1",
+      "exit_code": 0,
+      "seconds": 9.0,
+      "benchmark": "demo-0-1"
+    },
+    {
+      "id": "demo-0-0-0",
+      "at": "2026-11-20T19:09:38.329417+00:00",
+      "project": "java-orders",
+      "task": "TASK-001",
+      "tool": "java",
+      "revision": "2ac9a6746aca543af8dff39894cfe8173afba21eb01c6fae33d52947222855ef",
+      "exit_code": 1,
+      "seconds": 8.0,
+      "benchmark": "demo-0-0"
+    }
+  ],
+  "tasks": [
+    {
+      "project": "java-orders",
+      "task": "TASK-001",
+      "title": "Add endpoint",
+      "status": "done"
+    },
+    {
+      "project": "java-orders",
+      "task": "TASK-002",
+      "title": "Fix validation",
+      "status": "review"
+    },
+    {
+      "project": "java-orders",
+      "task": "TASK-003",
+      "title": "Improve tests",
+      "status": "in-progress"
+    },
+    {
+      "project": "dotnet-billing",
+      "task": "TASK-001",
+      "title": "Add endpoint",
+      "status": "done"
+    },
+    {
+      "project": "dotnet-billing",
+      "task": "TASK-002",
+      "title": "Fix validation",
+      "status": "review"
+    },
+    {
+      "project": "dotnet-billing",
+      "task": "TASK-003",
+      "title": "Improve tests",
+      "status": "in-progress"
+    },
+    {
+      "project": "react-portal",
+      "task": "TASK-001",
+      "title": "Add endpoint",
+      "status": "done"
+    },
+    {
+      "project": "react-portal",
+      "task": "TASK-002",
+      "title": "Fix validation",
+      "status": "review"
+    },
+    {
+      "project": "react-portal",
+      "task": "TASK-003",
+      "title": "Improve tests",
+      "status": "in-progress"
+    }
+  ],
+  "documents": [
+    {
+      "project": "java-orders",
+      "name": "README.md",
+      "body": "# java-orders\n\nIllustrative project documentation.\n\nQuality checks: java, trivy, sonar-java"
+    },
+    {
+      "project": "dotnet-billing",
+      "name": "README.md",
+      "body": "# dotnet-billing\n\nIllustrative project documentation.\n\nQuality checks: dotnet, gitleaks, sonar-dotnet"
+    },
+    {
+      "project": "react-portal",
+      "name": "README.md",
+      "body": "# react-portal\n\nIllustrative project documentation.\n\nQuality checks: typescript, playwright, sonar-ts"
+    }
+  ],
+  "platform_docs": [
+    {
+      "name": "architecture.md",
+      "body": "# Demo architecture\nCopilot \u2192 MCP \u2192 shared Docker workers \u2192 evidence \u2192 dashboard.\nDemo data is synthetic."
+    }
+  ]
+}

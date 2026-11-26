@@ -1,0 +1,1 @@
+{"new_code_coverage_min":80,"new_code_duplication_max":3,"new_confirmed_vulnerabilities_max":0,"required_checks":["tests","quality","security","review"],"max_repair_attempts":3,"critical_human_approval":true}

@@ -1,0 +1,2 @@
+# Independent target repository CI
+Copy the applicable YAML into the target repository's `.github/workflows/`. These are baseline build/test checks. Add protected SonarQube, SAST/SCA, secrets, artifact and deployment checks per target repository; require the relevant checks via branch protection. Never rely solely on the shared local runner for release approval. These examples are not activated by the platform's own CI.

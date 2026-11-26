@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "engineering": {
+      "type": "stdio",
+      "command": "/absolute/path/to/platform/.venv/bin/python",
+      "args": [
+        "/absolute/path/to/platform/toolhub/mcp_server.py"
+      ]
+    }
+  }
+}

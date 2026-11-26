@@ -1,0 +1,70 @@
+{
+  "mode": "simulation",
+  "scenario": "approval",
+  "status": "approval_required",
+  "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+  "candidate": "",
+  "deployed": "baseline",
+  "metrics": {
+    "attempts": 0,
+    "first_pass_ci": false,
+    "accepted": false,
+    "rollback": false,
+    "event_count": 5
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+      "stage": "spec.constitution",
+      "status": "pass",
+      "detail": {
+        "criteria": [
+          "add returns sum",
+          "no new vulnerabilities"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+      "stage": "context.retrieve",
+      "status": "pass",
+      "detail": {
+        "sources": [
+          "AGENTS.md",
+          "ADR",
+          "AST"
+        ]
+      }
+    },
+    {
+      "sequence": 3,
+      "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+      "stage": "spec.plan",
+      "status": "pass",
+      "detail": {
+        "tasks": [
+          "implement add",
+          "verify independently"
+        ]
+      }
+    },
+    {
+      "sequence": 4,
+      "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+      "stage": "policy.route",
+      "status": "pass",
+      "detail": {
+        "risk": "critical"
+      }
+    },
+    {
+      "sequence": 5,
+      "trace_id": "7b09fad9ccfefd9df1037f3d55f10ac9",
+      "stage": "policy.human_approval",
+      "status": "blocked",
+      "detail": {}
+    }
+  ]
+}

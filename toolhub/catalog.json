@@ -1,0 +1,42 @@
+{
+  "java": {
+    "service": "maven",
+    "command": "mvn -B verify"
+  },
+  "gradle": {
+    "service": "gradle",
+    "command": "gradle --no-daemon check"
+  },
+  "dotnet": {
+    "service": "dotnet",
+    "command": "dotnet test --configuration Release"
+  },
+  "typescript": {
+    "service": "node",
+    "command": "npm ci && npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "playwright": {
+    "service": "playwright",
+    "command": "npm ci && npx playwright test"
+  },
+  "trivy": {
+    "service": "trivy",
+    "command": "trivy fs --exit-code 1 --severity HIGH,CRITICAL ."
+  },
+  "gitleaks": {
+    "service": "gitleaks",
+    "command": "gitleaks dir --redact --exit-code 1 ."
+  },
+  "sonar-ts": {
+    "service": "sonar-scanner",
+    "command": "sonar-scanner -Dsonar.qualitygate.wait=true"
+  },
+  "sonar-java": {
+    "service": "maven",
+    "command": "mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.qualitygate.wait=true"
+  },
+  "sonar-dotnet": {
+    "service": "dotnet",
+    "command": "dotnet sonarscanner begin /k:\"$SONAR_PROJECT_KEY\" /d:sonar.host.url=\"$SONAR_HOST_URL\" /d:sonar.token=\"$SONAR_TOKEN\" /d:sonar.qualitygate.wait=true && dotnet build --no-incremental && dotnet test --no-build && dotnet sonarscanner end /d:sonar.token=\"$SONAR_TOKEN\""
+  }
+}

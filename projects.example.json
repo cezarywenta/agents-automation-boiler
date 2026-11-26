@@ -1,0 +1,5 @@
+{
+  "my-java": "/absolute/path/to/java-repo",
+  "my-dotnet": "/absolute/path/to/dotnet-repo",
+  "my-react": "/absolute/path/to/react-repo"
+}

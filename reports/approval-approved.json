@@ -1,0 +1,297 @@
+{
+  "mode": "simulation",
+  "scenario": "approval",
+  "status": "deployed",
+  "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+  "candidate": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+  "deployed": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+  "metrics": {
+    "attempts": 1,
+    "first_pass_ci": true,
+    "accepted": true,
+    "rollback": false,
+    "event_count": 29
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "spec.constitution",
+      "status": "pass",
+      "detail": {
+        "criteria": [
+          "add returns sum",
+          "no new vulnerabilities"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "context.retrieve",
+      "status": "pass",
+      "detail": {
+        "sources": [
+          "AGENTS.md",
+          "ADR",
+          "AST"
+        ]
+      }
+    },
+    {
+      "sequence": 3,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "spec.plan",
+      "status": "pass",
+      "detail": {
+        "tasks": [
+          "implement add",
+          "verify independently"
+        ]
+      }
+    },
+    {
+      "sequence": 4,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "policy.route",
+      "status": "pass",
+      "detail": {
+        "risk": "critical"
+      }
+    },
+    {
+      "sequence": 5,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "policy.human_approval",
+      "status": "pass",
+      "detail": {
+        "simulated": true
+      }
+    },
+    {
+      "sequence": 6,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "sandbox.allocate",
+      "status": "pass",
+      "detail": {
+        "isolation": "simulated",
+        "attempt": 1
+      }
+    },
+    {
+      "sequence": 7,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "agent.implement",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "source": "def add(a: int, b: int) -> int:\n    return a + b\n",
+        "attempt": 1
+      }
+    },
+    {
+      "sequence": 8,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.unit",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 9,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.integration",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 10,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.contract",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 11,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.e2e",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 12,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.mutation",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 13,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.architecture",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 14,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.sonarqube",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 15,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.sast",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 16,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.sca",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 17,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.secrets",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 18,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.review",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 19,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "verify.revision_binding",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 20,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "policy.quality_gate",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "coverage": 100,
+        "duplication": 0
+      }
+    },
+    {
+      "sequence": 21,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "pr.review",
+      "status": "pass",
+      "detail": {
+        "revision": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 22,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "ci.build",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 23,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "ci.sbom",
+      "status": "pass",
+      "detail": {
+        "format": "CycloneDX",
+        "simulated": true
+      }
+    },
+    {
+      "sequence": 24,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "ci.sign",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be",
+        "simulated": true
+      }
+    },
+    {
+      "sequence": 25,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "cd.staging",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 26,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "cd.canary",
+      "status": "pass",
+      "detail": {
+        "traffic_percent": 10
+      }
+    },
+    {
+      "sequence": 27,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "sre.slo",
+      "status": "pass",
+      "detail": {
+        "error_rate": 0.001,
+        "threshold": 0.01,
+        "latency_p95_ms": 120
+      }
+    },
+    {
+      "sequence": 28,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "cd.promote",
+      "status": "pass",
+      "detail": {
+        "digest": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      }
+    },
+    {
+      "sequence": 29,
+      "trace_id": "660e9b236601e8e1d8544df14121a3d1",
+      "stage": "sre.feedback",
+      "status": "pass",
+      "detail": {
+        "action": "retain evidence for regression dataset"
+      }
+    }
+  ]
+}
